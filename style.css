@@ -1,0 +1,153 @@
+body {
+  background-color: #007bff;
+  font-family: Arial, sans-serif;
+  
+}
+.titulo{
+  color: saddlebrown;
+  background-color: sandybrown;
+  text-align: center;
+}
+.contenedor {
+  display: flex;             /* Pone las cajas una al lado de otra */
+  justify-content: center;  
+  gap: 20px;                 /* Espacio entre cajas */
+  padding: 40px;
+  flex-wrap: wrap; /* 🔹 Si hay muchas, salta a otra fila automáticamente */
+
+}
+
+.fila {
+  display: flex;          /* 🔹 Hace que las cajas estén una al lado de otra */
+  gap: 20px;              /* Espacio entre cajas */
+}
+
+.caja {
+  background-color: white;
+  border: 3px solid #007bff;
+  border-radius: 15px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+  text-align: center;
+  transition: transform 0.3s ease; 
+
+}
+
+/* 🔹 Estilo de la imagen dentro de la caja */
+.caja img {
+  width: 250%;           /* Hace que la imagen se ajuste al ancho de la caja */
+  height: 150px;        
+  object-fit: cover;     /* Recorta la imagen sin deformarla */
+  border-radius: 10px;   
+  margin-bottom: 10px;   /* Espacio debajo de la imagen */
+  width: 100%;
+  height: 350px;
+  object-fit: cover; /* Ajusta la imagen sin deformarla (recorta si hace falta) */
+
+}
+
+.caja:hover {
+  transform: scale(1.1);  
+  cursor: pointer; 
+}
+
+.boton {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 14px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.boton:hover {
+  background-color: #218838;
+  transform: scale(1.1);
+}
+
+ /* 🛒 Lista del carrito */
+ #listaCarrito {
+  background: white;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+  display: none;
+}
+
+#listaCarrito ul {
+  list-style: none;
+  padding: 0;
+}
+
+#listaCarrito li {
+  padding: 5px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.carrito {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.menu-categorias {
+  position: relative;
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.btn-categorias {
+  background: #222;
+  color: #fff;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-categorias:hover {
+  background: #444;
+}
+
+/* Lista oculta con animación */
+.categorias-animadas {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: white;
+  position: absolute;
+  width: 150px;
+  border-radius: 8px;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease-out;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.categorias-animadas.open {
+  max-height: 300px; /* suficiente para que se despliegue */
+}
+
+.categorias-animadas li {
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.categorias-animadas li:hover {
+  background: #eee;
+}
+

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cajas con Imagen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        🕹️ Tienda de Juegos
+        <div class="carrito" onclick="mostrarCarrito()">🛒 Carrito: <span id="contador">0</span></div>
+        <nav class="menu-categorias">
+            <div class="btn-categorias" onclick="toggleCategorias()"> Categorías</div>
+            
+            <ul id="listaCategorias" class="categorias-animadas">
+              <li onclick="irCategoria('terror.html')">Terror</li>
+              <li>Acción</li>
+              <li>Fantasía</li>
+              <li>FPS</li>
+              <li>VR</li>
+            </ul>
+          </nav>
+          
+      </header>
+  
+    <h1 class="titulo"> <marquee scrollamount="25"> Catalogo de juegos </marquee></h1>
+    <div class="contenedor">
+
+        <div class="caja">
+        <img src="img/asasin.jpg" alt="Juego 1">
+        <h2>Juego 1</h2>
+        <p>Un juego increíble lleno de aventuras.</p>
+        <button class="boton" onclick="agregarAlCarrito('Assasin creed')">Agregar al carrito</button>
+    </div>
+
+        <div class="caja">
+    
+            <img src="img/uncharted3.jpg" alt="Juego 2">
+            <h2>Juego 2</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('uncharted 3 ')">Agregar al carrito</button>
+        </div>
+
+        <div class="caja">
+            <img src="img/call of duty.webp" alt="Juego 3">
+            <h2>Juego 3</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('Call of duty ')">Agregar al carrito</button>
+        </div>
+    
+        <div class="caja">
+            <img src="img/sonic.jpg" alt="juego4" >
+            <h2>Juego 4</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('sonic ')">Agregar al carrito</button>
+        </div>
+        
+        <div class="caja">
+            <img src="img/sega.jpg" alt="juego4" >
+            <h2>Juego 5</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('Sonic racing ')">Agregar al carrito</button>
+
+        </div>
+        
+        <div class="caja">
+            <img src="img/2006.jpeg" alt="juego4" >
+            <h2>Juego 6</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('sonic 2006')">Agregar al carrito</button>
+
+        </div>
+        
+        <div class="caja">
+            <img src="img/mickey.jpg" alt="juego4" >
+            <h2>Juego 7</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('epic mickey 2')">Agregar al carrito</button>
+
+        </div>
+        
+        <div class="caja">
+            <img src="img/toy sotry.jpg "alt="juego4" >
+            <h2>Juego 8</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('toy story 3 ')">Agregar al carrito</button>
+
+        </div>
+        
+        <div class="caja">
+            <img src="img/pato.jpg "alt="juego4" >
+            <h2>Juego 9</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('pato aventurad ')">Agregar al carrito</button>
+
+        </div>
+        
+        <div class="caja">
+            <img src="img/tansfdored sonic.jpg "alt="juego4" >
+            <h2>Juego 9</h2>
+            <p>Explora mundos fantásticos y desafíos únicos.</p>
+            <button class="boton" onclick="agregarAlCarrito('sonci racing transformed ')">Agregar al carrito</button>
+        </div>
+
+        <div id="listaCarrito">
+            <h3>🛍️ Tu carrito:</h3>
+            <ul id="itemsCarrito"></ul>
+          </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
